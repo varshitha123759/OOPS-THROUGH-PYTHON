@@ -1,0 +1,14 @@
+from tkinter import*
+from tkinter import *
+from time import strftime
+root=Tk()
+root.title('CSE B AClock')
+def time():
+    string = strftime('%d:%m:%y,%H:%M:%S:%p')
+    lbl.config(text=string)
+    lbl.after(100,time)
+
+lbl = Label(root,font=('ARIAL',40,'bold'),background='white',foreground = 'black' )
+lbl.pack(anchor='center')
+time()
+date()
